@@ -1,0 +1,13 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Hello PageController!{% endblock %}
+
+{% block body %}
+<h1>Tech blog</h1>
+<p>Latest articles about IT and development.</p>
+
+{% for post in posts %}
+  <a href="{{ path('app_post_show', {id: post.id}) }}">{{ post.title }}</a>
+{% endfor %}
+
+{% endblock %}
